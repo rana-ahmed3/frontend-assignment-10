@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Login System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Form -->
+    <div class="container" id="login-container">
+        <h1>Smart Login System</h1>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="login-email">Enter your email</label>
+                <input type="email" id="login-email" required>
+                <div class="error-message" id="login-email-error"></div>
+            </div>
+            <div class="form-group">
+                <label for="login-password">Enter your password</label>
+                <input type="password" id="login-password" required>
+                <div class="error-message" id="login-password-error"></div>
+            </div>
+            <button type="submit">Login</button>
+            <div class="switch-form">
+                Don't have an account? <a id="show-signup">Sign Up</a>
+            </div>
+        </form>
+    </div>
+
+    <!-- Signup Form -->
+    <div class="container hidden" id="signup-container">
+        <h1>Create Account</h1>
+        <form id="signup-form">
+            <div class="form-group">
+                <label for="signup-name">Full Name</label>
+                <input type="text" id="signup-name" required>
+                <div class="error-message" id="signup-name-error"></div>
+            </div>
+            <div class="form-group">
+                <label for="signup-email">Enter your email</label>
+                <input type="email" id="signup-email" required>
+                <div class="error-message" id="signup-email-error"></div>
+            </div>
+            <div class="form-group">
+                <label for="signup-password">Enter your password</label>
+                <input type="password" id="signup-password" required>
+                <div class="error-message" id="signup-password-error"></div>
+            </div>
+            <div class="form-group">
+                <label for="signup-confirm-password">Confirm your password</label>
+                <input type="password" id="signup-confirm-password" required>
+                <div class="error-message" id="signup-confirm-password-error"></div>
+            </div>
+            <button type="submit">Sign Up</button>
+            <div class="switch-form">
+                Already have an account? <a id="show-login">Login</a>
+            </div>
+        </form>
+    </div>
+
+    <!-- Home Page -->
+    <div class="container hidden" id="home-container">
+        <div class="home-container">
+            <h1>Welcome</h1>
+            <div class="welcome-text">Hello, <span class="user-name" id="user-name"></span>!</div>
+            <p>You have successfully logged into the Smart Login System.</p>
+            <button class="logout-btn" id="logout-btn">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
